@@ -184,7 +184,7 @@ export const guideData: GuideSection[] = [
             </ul>
           </li>
           <li>
-            <strong>Go to Vercel:</strong> Log in and click "Add New..." -> "Project".
+            <strong>Go to Vercel:</strong> Log in and click "Add New..." &rarr; "Project".
           </li>
           <li>
             <strong>Import Git Repository:</strong> You should see your "my-first-app" in the list. Click "Import".
